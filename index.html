@@ -387,8 +387,8 @@ babe i love u soo much
 
     loginForm.addEventListener('submit', function (event) {
       event.preventDefault();
-      const u = usernameInput.value.trim();
-      const p = passwordInput.value;
+      const u = usernameInput.value.trim().toLowerCase();
+      const p = passwordInput.value.trim().toLowerCase();
 
       if (u === 'sara' && p === 'sara') {
         errorMsg.style.display = 'none';
